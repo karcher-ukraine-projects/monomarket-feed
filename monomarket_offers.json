@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2026-12-03T19:50:31Z",
+    "updatedAt": "2026-12-04T10:08:27Z",
     "total": 621,
     "data": [
         {
@@ -1677,8 +1677,8 @@
             "manufacture": null
         },
         {
-            "code": "12696400",
-            "price": 29999,
+            "code": "12696600",
+            "price": 36999,
             "old_price": null,
             "availability": true,
             "stock": 10,
