@@ -1,6 +1,6 @@
 {
-    "updatedAt": "2026-12-15T05:31:01Z",
-    "total": 615,
+    "updatedAt": "2026-12-16T02:00:41Z",
+    "total": 614,
     "data": [
         {
             "code": "00162420",
@@ -15536,37 +15536,6 @@
         {
             "code": "69042120",
             "price": 2270,
-            "old_price": null,
-            "availability": true,
-            "stock": 10,
-            "warehouses": null,
-            "warranty_type": "manufacturer",
-            "warranty_period": 12,
-            "max_pay_in_parts": 12,
-            "delivery_methods": [
-                {
-                    "method": "nova-post:branch",
-                    "price": 0
-                },
-                {
-                    "method": "nova-post:cargo_branch",
-                    "price": 0
-                },
-                {
-                    "method": "nova-post:postomat",
-                    "price": 0
-                },
-                {
-                    "method": "courier:nova-post",
-                    "price": 0
-                }
-            ],
-            "days_to_dispatch": 1,
-            "manufacture": null
-        },
-        {
-            "code": "69042520",
-            "price": 2970,
             "old_price": null,
             "availability": true,
             "stock": 10,
