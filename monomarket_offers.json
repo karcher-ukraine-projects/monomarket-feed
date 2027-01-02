@@ -1,5 +1,5 @@
 {
-    "updatedAt": "2027-01-02T01:28:01Z",
+    "updatedAt": "2027-01-02T08:20:56Z",
     "total": 636,
     "data": [
         {
@@ -3569,7 +3569,7 @@
         },
         {
             "code": "15136500",
-            "price": 9999,
+            "price": 99999,
             "old_price": null,
             "availability": true,
             "stock": 10,
